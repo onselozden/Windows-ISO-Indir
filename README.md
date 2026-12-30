@@ -43,3 +43,6 @@ mcs -target:winexe -codepage:utf8 -win32res:assets/app.res -resource:assets/logo
 ## Hazırlayan
 
 Önsel Özden
+
+## Güncelleme
+Program açılınca yeni sürüme kendisi bakar. Yeni sürüm varsa sağ üstte mavi **Güncelle** düğmesi çıkar; basınca indirir, kendini yeniler ve yeniden açılır.
